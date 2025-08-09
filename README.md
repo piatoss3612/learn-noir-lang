@@ -35,3 +35,9 @@ bb write_vk -b ./target/simple_circuit.json -o ./target
 ```bash
 bb verify -k ./target/vk -p ./target/proof -i ./target/public_inputs
 ```
+
+## 7. Generate the Solidity verifier
+
+```bash
+bb write_solidity_verifier -k ./target/vk -o ./src/Verifier.sol
+```
